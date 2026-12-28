@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>애플뮤직 한국 TOP 100</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <h1>애플뮤직 한국 TOP 100</h1>
+    <p id="updated" class="updated"></p>
+    <input id="search" class="search" type="search" placeholder="곡명 또는 가수 검색" aria-label="곡명 또는 가수 검색">
+  </header>
+
+  <main>
+    <ol id="chart" class="chart"></ol>
+    <p id="message" class="message" role="status" hidden></p>
+  </main>
+
+  <footer class="footer">데이터 출처: Apple Music RSS</footer>
+
+  <script src="chart-data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
