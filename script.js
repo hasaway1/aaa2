@@ -25,7 +25,9 @@ function createItem(song) {
 
   const artwork = document.createElement("img");
   artwork.className = "artwork";
-  artwork.src = song.artwork;
+  // 1~3위 카드는 크게 보이므로 고해상도 이미지를 쓴다.
+  artwork.src =
+    song.rank <= 3 ? song.artwork.replace("200x200bb", "500x500bb") : song.artwork;
   artwork.alt = "";
   artwork.width = 56;
   artwork.height = 56;
